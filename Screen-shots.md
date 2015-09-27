@@ -15,7 +15,7 @@
 ####Orders Screen: Place / Modify Order ####
 ![](https://github.com/virusme/GUI-Interface-to-Interactive-Brokers-IB-Gateway/blob/master/screenshots/screen_4.png)
 
-####Orders Screen: Extra Ticker and Order Attributes###
+####Orders Screen: Extended Ticker and Order Attributes###
 ![](https://github.com/virusme/GUI-Interface-to-Interactive-Brokers-IB-Gateway/blob/master/screenshots/screen_5.png)
 
 ![](https://github.com/virusme/GUI-Interface-to-Interactive-Brokers-IB-Gateway/blob/master/screenshots/screen_6.png)
