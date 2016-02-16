@@ -1,5 +1,5 @@
 ## GUI Interface to Interactive Brokers API ##
-[Images](snapshots/screen_1.png)
+![Images](snapshots/screen_1.png)
 
 * This project provides a VB.NET GUI interface to Interactive Broker TWS CSharp API. 
 
