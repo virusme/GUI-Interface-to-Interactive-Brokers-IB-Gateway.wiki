@@ -1,5 +1,4 @@
 ## GUI Interface to Interactive Brokers API ##
-![Connection Tab](https://github.com/virusme/Automated-Trader-for-NSE/blob/master/screenshots/tabs_connection.png)
 
 * This project provides a VB.NET GUI interface to Interactive Broker TWS CSharp API. 
 
